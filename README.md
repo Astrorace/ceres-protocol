@@ -4,20 +4,23 @@
 
 # The Ceres Protocol (`$ATRC`) — Reference Economic & Clearing Specification
 
-Reference TypeScript specification and verification suite for **ASTRORACE**'s fixed-supply token economy (`$ATRC`), `M11` peer-to-peer module marketplace clearing split, and Pseudo-Random Distribution (`PRD`) container pity guarantees.
+Reference TypeScript specification and verification suite for **ASTRORACE**'s finalized fixed-supply token economy (`$ATRC`, Post-Seed Round, December 2026), `M11` peer-to-peer module marketplace clearing split, and Pseudo-Random Distribution (`PRD`) container pity guarantees.
 
-- **Official Website:** [https://astrorace.app](https://astrorace.app)
-- **Token Network:** `BNB Chain (BEP-20)` *(Exclusively on BNB Chain)*
+- **Official Website / Play (Desktop & Mobile):** [https://astrorace.app](https://astrorace.app) · [https://play.astrorace.app](https://play.astrorace.app)
+- **Token Network:** `BNB Chain (BEP-20)` (Pre-TGE)
+- **Seed Round ($3M Closed, Dec 2026):** [Announcement](https://x.com/cexaidfunding/status/2130231519138472053) · [RootData](https://www.rootdata.com/projects/detail/ASTRORACE?k=MjY0MDU%3D)
+- **Verified Season 1 Pioneer NFTs (219,513 Claims):** [BscScan](https://bscscan.com/token/0xaEeCFa967136f85e850F2b28c1aBC709F46AFa35) · [Element](https://element.market/collections/astrorace-season-1-pioneer)
 - **Full Whitepaper & Docs:** [https://astrorace.gitbook.io/astrorace-docs/](https://astrorace.gitbook.io/astrorace-docs/) · [https://astrorace.app/docs/](https://astrorace.app/docs/)
 
 ---
 
 ## Key Invariants Verified in This Repository
 
-1. **Hard Cap & Zero Gameplay Minting (`src/allocation.ts`):**
+1. **Finalized Supply & TGE Breakdown (`src/allocation.ts`):**
    - `ATRC_MAX_SUPPLY = 200,000,000` (`Minting Disabled` permanently; `0%` gameplay emission).
-   - `ATRC_INITIAL_CIRCULATING_SUPPLY = 20,600,000` (`10.30%` at TGE).
-   - `0%` TGE unlock for Core Team (`12-month` cliff + `36-month` linear) and Treasury (`6-month` cliff + `36-month` linear).
+   - `ATRC_INITIAL_CIRCULATING_SUPPLY = 20,600,000` (`10.30%` at TGE: `10.0M` Community Airdrop + `5.0M` Liquidity & MM + `4.0M` Community & Ecosystem + `1.6M` Seed & Strategic Investors).
+   - `Seed & Strategic Investors` (`8%` = `16M ATRC`): `10%` (`1.6M`) at TGE, `3-month` cliff, `18-month` linear vesting.
+   - `0%` TGE unlock for Core Team (`15%`, `12-month` cliff + `36-month` linear), Treasury (`20%`, `6-month` cliff + `36-month` linear), Advisors (`4%`, `6-month` cliff), and Bug Bounty (`3%`).
 2. **Atomic `M11` P2P Marketplace Clearing (`src/clearing.ts`):**
    - **95.0%** (`9500 bps`) instant settlement to Seller.
    - **2.5%** (`250 bps`) permanently burned on every transaction.
